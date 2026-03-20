@@ -1,18 +1,8 @@
 """
-    No arquivo app.py, desenvolva um programa em Python que:
-
-    Peça o nome do aparelho (ex.: “Geladeira”).
-    Peça a potência do aparelho em watts (W).
-    Peça o tempo médio de uso diário em horas.
-    Calcule o consumo mensal em kWh, usando a fórmula:
-    consumoMensal = (potencia * horasDia * 30) / 1000
-
-4. Mostre na tela o resultado formatado, por exemplo: 
-
-    Aparelho: Geladeira
-    Consumo estimado: 45 kWh/mês
+Calculadora de consumo eletrico
 """
 import os
+
 #solicitacao dos dados do aparelho
 aparelho = input("Registre o nome do eletrodomestico:\n")
 potencia = float(input(f"Forneca a potencia em watts(W) do(a) {aparelho}:\n"))
